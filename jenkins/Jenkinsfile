@@ -21,9 +21,9 @@ pipeline {
                 sh './jenkins/scripts/deliver.sh'
             }
         }
-        stage('post-build-step') {
+        stage('Post-Build') {
             steps {
-               echo "Build is completed and post verification is done"
+               echo 'Build is completed '
             }
         }
         stage('Complete') {
